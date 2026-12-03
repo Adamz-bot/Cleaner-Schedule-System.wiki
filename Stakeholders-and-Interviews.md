@@ -7,7 +7,6 @@ The main stakeholders for the Cleaner Schedule System are **Cleaner Supervisors*
 | Stakeholder | Description | Involvement in the System |
 | :--- | :--- | :--- |
 | **Cleaner Supervisors** *(Primary)* | Personnel responsible for organizing, coordinating, and supervising campus cleaning activities. | Manage recurring weekly schedules, assign cleaners, maintain location records, review lecturer requests, update statuses, monitor cleaning operations, and submit reports. |
-| **Lecturers** *(Secondary)* | Academic staff who use campus facilities such as lecture rooms, offices, and shared spaces. | View weekly cleaning schedules, request additional cleaning, track their request status, view reports for their requests, and submit review/comment feedback. |
 
 ---
 
