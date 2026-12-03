@@ -24,7 +24,7 @@ The Cleaner Schedule System organizes cleaning activities by recurring days of t
 | User | Main Responsibilities |
 | :--- | :--- |
 | **Cleaner Supervisors** | Create and update recurring weekly cleaning schedules; assign cleaners; manage campus cleaning locations; review and update lecturer request statuses; monitor operations; submit cleaning reports. |
-| **Lecturers** | View regular weekly cleaning schedules; submit additional cleaning requests; track their request status; view reports associated with their requests; provide ratings and comments. |
+
 
 ### Core System Modules
 | Module | Description |
